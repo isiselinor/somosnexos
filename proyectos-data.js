@@ -125,9 +125,9 @@
 
       { tipo: 'aporte', titulo: 'Dona a NEXOS', titulo_en: 'Donate to NEXOS', grupo: 'Donar', grupo_en: 'Donate', enlace: 'donar',
         texto: 'Por nuestros canales de siempre. Tu aporte aparece en Transparencia.', texto_en: 'Through our usual channels. Your donation shows up in Transparency.' },
-      { tipo: 'aporte', titulo: 'Compra y escucha “Falla / Boconó”', titulo_en: 'Buy and listen to “Falla / Boconó”', grupo: 'Ir a Bandcamp', grupo_en: 'Go to Bandcamp', enlace: '',
+      { tipo: 'aporte', titulo: 'Compra y escucha “Falla / Boconó”', titulo_en: 'Buy and listen to “Falla / Boconó”', grupo: 'Ir a Bandcamp', grupo_en: 'Go to Bandcamp', enlace: 'https://lavidaboheme.bandcamp.com/album/falla-bocon',
         texto: 'La canción de La Vida Boheme, en Bandcamp.', texto_en: 'La Vida Boheme’s song, on Bandcamp.' },
-      { tipo: 'aporte', titulo: 'Patrocina un músico', titulo_en: 'Sponsor a musician', grupo: 'Patrocinar', grupo_en: 'Sponsor', enlace: '',
+      { tipo: 'aporte', titulo: 'Patrocina un músico', titulo_en: 'Sponsor a musician', grupo: 'Patrocinar', grupo_en: 'Sponsor', enlace: 'https://www.yosoylavidaboheme.com/#falla-bocono',
         texto: 'Cubre las necesidades inmediatas de un músico para que pueda seguir tocando.', texto_en: 'Cover a musician’s immediate needs so they can keep playing.' },
 
       { tipo: 'aliado', titulo: 'La Vida Boheme', imagen: VS + 'logo-la-vida-boheme.png', enlace: 'https://yosoylavidaboheme.com/', instagram: 'lavidaboheme' },
