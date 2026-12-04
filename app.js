@@ -5054,7 +5054,7 @@ function EditorialLandingExport() {
     porProyEy: 'By project',
     porProyTit: 'Where it was invested',
     pruebasEy: 'The proof',
-    pruebasTxt: 'Every invoice and every photo, sorted by date in open folders. Check them whenever you want.',
+    pruebasTxt: 'Every delivery with its photo, sorted by date in an open folder. Check it whenever you want.',
     verFacturas: 'See invoices ↗',
     verFotos: 'See photos ↗',
     buscarTit: 'Donated? Find your name',
@@ -5104,7 +5104,7 @@ function EditorialLandingExport() {
     porProyEy: 'Por proyecto',
     porProyTit: 'En qué se invirtió',
     pruebasEy: 'Las pruebas',
-    pruebasTxt: 'Cada factura y cada foto, ordenadas por fecha en carpetas abiertas. Revísalas cuando quieras.',
+    pruebasTxt: 'Cada entrega con su foto, ordenada por fecha en una carpeta abierta. Revísala cuando quieras.',
     verFacturas: 'Ver facturas ↗',
     verFotos: 'Ver fotos ↗',
     buscarTit: '¿Donaste? Busca tu nombre',
@@ -5129,7 +5129,7 @@ function EditorialLandingExport() {
     }]
   });
   P.transpLead = lang === 'EN' ? 'You can search every donation received and the expenses categorized by project.' : 'Puedes buscar todas las donaciones recibidas y los gastos categorizados por proyecto.';
-  P.evidenciaTit = lang === 'EN' ? 'Invoices and photos' : 'Facturas y fotos';
+  P.evidenciaTit = lang === 'EN' ? 'Photos' : 'Fotos';
   var proyectosTodos = loadingData ? [] : window.nexosProyectos(lang);
   var cerrado = proyectosTodos.filter(function (p) {
     return p.tipo === 'cerrado';
@@ -5782,8 +5782,8 @@ function EditorialLandingExport() {
       flexWrap: 'wrap',
       gap: 12
     }
-  }, x.enlaceFacturas ? React.createElement("a", {
-    href: x.enlaceFacturas,
+  }, x.enlaceFotos ? React.createElement("a", {
+    href: x.enlaceFotos,
     target: "_blank",
     rel: "noopener",
     style: {
@@ -5796,22 +5796,6 @@ function EditorialLandingExport() {
       display: 'inline-flex',
       alignItems: 'center',
       textDecoration: 'none'
-    }
-  }, P.verFacturas) : null, x.enlaceFotos ? React.createElement("a", {
-    href: x.enlaceFotos,
-    target: "_blank",
-    rel: "noopener",
-    style: {
-      border: '2px solid var(--blue-lt)',
-      color: '#fff',
-      fontWeight: 800,
-      borderRadius: 999,
-      padding: '0 26px',
-      minHeight: 50,
-      display: 'inline-flex',
-      alignItems: 'center',
-      textDecoration: 'none',
-      boxSizing: 'border-box'
     }
   }, P.verFotos) : null)))) : null, !proyecto && pagina === 'nosotros' ? React.createElement(React.Fragment, null, React.createElement("section", {
     style: {

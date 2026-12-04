@@ -356,7 +356,7 @@ function EditorialLandingExport() {
     enDonaciones:function(n){ return 'in ' + n + ' donations'; }, enCompras:function(n){ return 'in ' + n + ' purchases with invoice'; }, paraProyectos:'for the projects in progress', verCadaGasto:'See every expense →',
     empezamosEy:'Where we started', cierreTit:'The next project starts with you', cierreTxt:'Tap Donate, choose the payment method and copy the details.',
     transpTit:'Every dollar, <span style="color:var(--amber)">in plain sight</span>', transpLead2:'',
-    porProyEy:'By project', porProyTit:'Where it was invested', pruebasEy:'The proof', pruebasTxt:'Every invoice and every photo, sorted by date in open folders. Check them whenever you want.',
+    porProyEy:'By project', porProyTit:'Where it was invested', pruebasEy:'The proof', pruebasTxt:'Every delivery with its photo, sorted by date in an open folder. Check it whenever you want.',
     verFacturas:'See invoices ↗', verFotos:'See photos ↗', buscarTit:'Donated? Find your name', buscarSub:'Thank you for helping, donations are the engine of our work.',
     misionHtml:'We are <span style="color:var(--amber)">the bridge</span> between those who want to help and the real needs of our country.', nosotrosEy:'About us',
     misionTxt:'Direct, human and transparent aid.',
@@ -375,7 +375,7 @@ function EditorialLandingExport() {
     enDonaciones:function(n){ return 'en ' + n + ' donaciones'; }, enCompras:function(n){ return 'en ' + n + ' compras con factura'; }, paraProyectos:'para los proyectos en curso', verCadaGasto:'Ver cada gasto →',
     empezamosEy:'Donde empezamos', cierreTit:'El próximo proyecto empieza con tu aporte', cierreTxt:'Toca Donar, elige el medio de pago y copia los datos.',
     transpTit:'Cada dólar, <span style="color:var(--amber)">a la vista</span>',
-    porProyEy:'Por proyecto', porProyTit:'En qué se invirtió', pruebasEy:'Las pruebas', pruebasTxt:'Cada factura y cada foto, ordenadas por fecha en carpetas abiertas. Revísalas cuando quieras.',
+    porProyEy:'Por proyecto', porProyTit:'En qué se invirtió', pruebasEy:'Las pruebas', pruebasTxt:'Cada entrega con su foto, ordenada por fecha en una carpeta abierta. Revísala cuando quieras.',
     verFacturas:'Ver facturas ↗', verFotos:'Ver fotos ↗', buscarTit:'¿Donaste? Busca tu nombre', buscarSub:'Gracias por ayudar, las donaciones son el motor de nuestra acción.',
     misionHtml:'Somos <span style="color:var(--amber)">el puente</span> entre los que quieren ayudar y las necesidades reales de nuestro país.', nosotrosEy:'Nosotros',
     misionTxt:'Ayuda directa, humana y transparente.',
@@ -387,7 +387,7 @@ function EditorialLandingExport() {
     faqNuevas:[{ q:'¿A qué proyecto va mi donación?', a:'Al fondo común de NEXOS. Desde ahí la invertimos en los proyectos en curso, empezando por lo más urgente.' },{ q:'¿Qué es el fondo disponible?', a:'Lo que recibimos y todavía no se invirtió. Se usa en los proyectos en curso y en los que vienen.' }]
   });
   P.transpLead = lang === 'EN' ? 'You can search every donation received and the expenses categorized by project.' : 'Puedes buscar todas las donaciones recibidas y los gastos categorizados por proyecto.';
-  P.evidenciaTit = lang === 'EN' ? 'Invoices and photos' : 'Facturas y fotos';
+  P.evidenciaTit = lang === 'EN' ? 'Photos' : 'Fotos';
 
   const proyectosTodos = loadingData ? [] : window.nexosProyectos(lang);
   const cerrado = proyectosTodos.filter(function(p){ return p.tipo === 'cerrado'; })[0];
@@ -569,8 +569,7 @@ function EditorialLandingExport() {
             <p style={{ margin:0, fontSize:17, lineHeight:1.7, color:'var(--on-ink-soft)' }}>{P.pruebasTxt}</p>
           </div>
           <div style={{ display:'flex', flexWrap:'wrap', gap:12 }}>
-            {x.enlaceFacturas ? <a href={x.enlaceFacturas} target="_blank" rel="noopener" style={{ background:'var(--amber)', color:'var(--ink)', fontWeight:800, borderRadius:999, padding:'0 26px', minHeight:50, display:'inline-flex', alignItems:'center', textDecoration:'none' }}>{P.verFacturas}</a> : null}
-            {x.enlaceFotos ? <a href={x.enlaceFotos} target="_blank" rel="noopener" style={{ border:'2px solid var(--blue-lt)', color:'#fff', fontWeight:800, borderRadius:999, padding:'0 26px', minHeight:50, display:'inline-flex', alignItems:'center', textDecoration:'none', boxSizing:'border-box' }}>{P.verFotos}</a> : null}
+            {x.enlaceFotos ? <a href={x.enlaceFotos} target="_blank" rel="noopener" style={{ background:'var(--amber)', color:'var(--ink)', fontWeight:800, borderRadius:999, padding:'0 26px', minHeight:50, display:'inline-flex', alignItems:'center', textDecoration:'none' }}>{P.verFotos}</a> : null}
           </div>
         </div>
       </section>
