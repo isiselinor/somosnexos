@@ -297,8 +297,8 @@ function EditorialLandingExport() {
   React.useEffect(function(){ try { localStorage.setItem('nexos.lang', lang); } catch (e) {} document.documentElement.lang = lang === 'EN' ? 'en' : 'es'; }, [lang]);
   const d = window.nexosContent(lang); const u = d.ui;
   const P = lang === 'EN'
-    ? { miraUso:'See how your help was used →', verTransparencia:'See everything in Transparency →', cargando:'Loading live figures…', buscarLead:'Type at least 3 letters to see your donations.', verGastos:'See expenses, receipts and photos in Transparency →', transpLead:'Every dollar received, every purchase with its receipt and every delivery with its photo.', escribenos:'Write to us on Instagram →', evidenciaTit:'Receipts and photos' }
-    : { miraUso:'Mira en qué se usó tu ayuda →', verTransparencia:'Ver todo en Transparencia →', cargando:'Cargando cifras en vivo…', buscarLead:'Escribe al menos 3 letras y mira tus aportes.', verGastos:'Ver gastos, facturas y fotos en Transparencia →', transpLead:'Cada dólar recibido, cada compra con su factura y cada entrega con su foto.', escribenos:'Escríbenos por Instagram →', evidenciaTit:'Facturas y fotos' };
+    ? { miraUso:'See how your help was used →', verTransparencia:'See everything in Transparency →', cargando:'Loading live figures…', buscarLead:'Type at least 3 letters to see your donations.', verGastos:'See expenses and photos in Transparency →', transpLead:'Every dollar received, every purchase with its receipt and every delivery with its photo.', escribenos:'Write to us on Instagram →', evidenciaTit:'Receipts and photos' }
+    : { miraUso:'Mira en qué se usó tu ayuda →', verTransparencia:'Ver todo en Transparencia →', cargando:'Cargando cifras en vivo…', buscarLead:'Escribe al menos 3 letras y mira tus aportes.', verGastos:'Ver gastos y fotos en Transparencia →', transpLead:'Cada dólar recibido, cada compra con su factura y cada entrega con su foto.', escribenos:'Escríbenos por Instagram →', evidenciaTit:'Facturas y fotos' };
   const [t, setTweak] = window.useTweaks(TWEAK_DEFAULTS);
   const pal = t.palette || TWEAK_DEFAULTS.palette;
   React.useEffect(function(){

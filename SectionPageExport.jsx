@@ -88,7 +88,6 @@ function SectionPageExport({ id, onClose, onOpen, onDonate, lang }) {
 
       {id === 'evidencia' ? (
         <div style={{ ...col, marginTop:30, display:'grid', gap:12 }}>
-          {x.enlaceFacturas ? <DriveLinkButton tone="blue" href={x.enlaceFacturas}>{u.verFacturas}</DriveLinkButton> : null}
           {x.enlaceFotos ? <DriveLinkButton tone="coral" href={x.enlaceFotos}>{u.verFotos}</DriveLinkButton> : null}
         </div>) : null}
 

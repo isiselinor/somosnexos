@@ -64,7 +64,6 @@ function SectionWindowExport({ id, onClose, onOpen, onDonate, variant, lang }) {
               </div>) : null}
             {id === 'evidencia' ? (
               <div style={{ display:'grid', gap:12, marginTop:22 }}>
-                {x.enlaceFacturas ? <DriveLinkButton tone="blue" href={x.enlaceFacturas}>📄 Ver facturas de compras</DriveLinkButton> : null}
                 {x.enlaceFotos ? <DriveLinkButton tone="coral" href={x.enlaceFotos}>📷 Ver fotos de las donaciones</DriveLinkButton> : null}
               </div>) : null}
             {v.formas ? <Button variant="quietBlue" href="https://instagram.com/somos.nexosve" target="_blank" style={{ marginTop:18 }}>Escribirnos por Instagram</Button> : null}
